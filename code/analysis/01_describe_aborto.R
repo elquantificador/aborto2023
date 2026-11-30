@@ -3,33 +3,18 @@
 
 # Librerías ---------------------------------------------------------------
 
-if(!require(tidyverse)) install.packages("tidyverse", repos = "http://cran.us.r-project.org")
-if(!require(readxl)) install.packages("readxl", repos = "http://cran.us.r-project.org")
-if(!require(ggplot2)) install.packages("ggplot2", repos = "http://cran.us.r-project.org")
-if(!require(patchwork)) install.packages("patchwork", repos = "http://cran.us.r-project.org")
+library(tidyverse)
+library(readxl)
+library(ggplot2)
+library(patchwork)
 
 # Datos -------------------------------------------------------------------
 
-# Le damos un nombre al url
-url <- "https://github.com/joyceliss/LIDE_ESPOL_Joyce_Sarmiento/raw/main/Base%20de%20datos.zip"
-# Creamos un directorio temporal
-td <- tempdir()
-# Creamos una carpeta temporal
-tf <- tempfile(tmpdir=td, fileext = ".zip")
-# Descargamos los discap en la carpeta temporal
-download.file(url,tf)
+# Las bases las descarga code/cleaning/00_download_wvs.R a data/raw/. El
+# primer archivo del .zip es la ronda 7 (2018) y el segundo la ronda 6 (2013).
 
-
-# Obtenemos el nombre del archivo dentro del archivo zip, lo descomprimimos (unzip), obtenemos el nombre del 
-# parche, y finalmente lo cargamos
-WVs.f.name <- unzip(tf, list=TRUE)[1,1]
-WV6.f.name <- unzip(tf, list=TRUE)[2,1]
-
-unzip(tf, files=WVs.f.name, exdir=td, overwrite=TRUE)
-unzip(tf, files=WV6.f.name, exdir=td, overwrite=TRUE)
-
-WVs.f.path <- file.path(td, WVs.f.name)
-WV6.f.path <- file.path(td, WV6.f.name)
+WVs.f.path <- "data/raw/F00010936-WVS_Wave_7_Ecuador_Excel_v2.0.xlsx"
+WV6.f.path <- "data/raw/F00007586-WV6_Data_Ecuador_Excel_v20201117.xlsx"
 
 data2018 <- read_excel(WVs.f.path)
 data2013 <- read_excel(WV6.f.path)
@@ -131,7 +116,7 @@ grafico_2013 + grafico_2018 +
                   caption = caption1,
                   theme = theme(plot.caption = element_text(hjust = 0)))
 
-ggsave("images/fig1.png", 
+ggsave("outputs/graphs/fig1.png", 
        device = "png", 
        width = 12.5, 
        height = 7, 
@@ -175,7 +160,7 @@ prop.table(table(data_aborto2018 %>% select(abortoDummy2018, sexo)), margin = 2)
     caption = caption
   )
 
-ggsave("images/fig2.png", device = "png", 
+ggsave("outputs/graphs/fig2.png", device = "png", 
        width = 12.5, 
        height = 7, 
        dpi = 900)
@@ -243,7 +228,7 @@ fig3a + fig3b +
                   caption = caption,
                   theme = theme(plot.caption = element_text(hjust = 0)))
 
-ggsave("images/fig3.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/fig3.png", device = "png", width = 12.5, height = 7, dpi = 900)
 
 edad_intervalos_labs <- 
   c("16 a 24 años", "25 a 34 años", "35 a 44 años", "45 a 54 años", "55 a 64 años", "Mayor a 65 años")
@@ -299,7 +284,7 @@ fig4a + fig4b +
                   caption = caption,
                   theme = theme(plot.caption = element_text(hjust = 0)))
 
-ggsave("images/fig4.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/fig4.png", device = "png", width = 12.5, height = 7, dpi = 900)
 
 religion_labs <- c("No creyente", "Catolico", "Protestante", "Ortodoxo", "Otro Cristiano", "Otro")
 names(religion_labs) <- c("0", "1", "2", "3", "8", "9")
@@ -351,5 +336,5 @@ fig5a + fig5b +
                   caption = caption,
                   theme = theme(plot.caption = element_text(hjust = 0)))
 
-ggsave("images/fig5.png", device = "png", width = 12.5, height = 7, dpi = 900)
+ggsave("outputs/graphs/fig5.png", device = "png", width = 12.5, height = 7, dpi = 900)
 
