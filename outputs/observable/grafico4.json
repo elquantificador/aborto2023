@@ -1,0 +1,129 @@
+{
+  "id": "aborto-2023-grafico4",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "No justificación del aborto por edad del encuestado",
+      "subtitle": "Datos de la WVS 2018"
+    },
+    "source_note": "Los porcentajes muestran la proporción de personas que no justifican el aborto, de acuerdo con las preguntas correspondientes de la WVS 2018, que puntúan del 1 al 10 el grado de justificación del aborto para los encuestados, en donde 1 es rechazo absoluto y 10 justificación absoluta. Se define la no justificación como respuestas del 1 al 6.",
+    "facet": "panel",
+    "facet_order": ["Encuestados hombres", "Encuestadas mujeres"],
+    "horizontal": true,
+    "drop_empty": true,
+    "x": "edad_intervalos",
+    "x_order": ["Mayor a 65 años", "55 a 64 años", "45 a 54 años", "35 a 44 años", "25 a 34 años", "16 a 24 años"],
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "value_axis_label": "% del total",
+    "y_domain": [0, 100],
+    "palette": {
+      "No justifica": "#F8766D"
+    },
+    "color_by": "respuesta",
+    "margin_left": 110,
+    "tip_fields": [
+      {
+        "field": "panel",
+        "label": "Grupo"
+      },
+      {
+        "field": "edad_intervalos",
+        "label": "Grupo etario"
+      },
+      {
+        "field": "porcentaje",
+        "label": "No justifica el aborto",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "16 a 24 años",
+      "porcentaje": 91.74,
+      "etiqueta": "91,74%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "25 a 34 años",
+      "porcentaje": 87.73,
+      "etiqueta": "87,73%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "35 a 44 años",
+      "porcentaje": 90.7,
+      "etiqueta": "90,7%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "45 a 54 años",
+      "porcentaje": 92.55,
+      "etiqueta": "92,55%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "55 a 64 años",
+      "porcentaje": 90.91,
+      "etiqueta": "90,91%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "edad_intervalos": "Mayor a 65 años",
+      "porcentaje": 94.87,
+      "etiqueta": "94,87%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "16 a 24 años",
+      "porcentaje": 87.97,
+      "etiqueta": "87,97%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "25 a 34 años",
+      "porcentaje": 85.59,
+      "etiqueta": "85,59%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "35 a 44 años",
+      "porcentaje": 89.09,
+      "etiqueta": "89,09%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "45 a 54 años",
+      "porcentaje": 82.19,
+      "etiqueta": "82,19%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "55 a 64 años",
+      "porcentaje": 84.34,
+      "etiqueta": "84,34%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "edad_intervalos": "Mayor a 65 años",
+      "porcentaje": 93.02,
+      "etiqueta": "93,02%",
+      "respuesta": "No justifica"
+    }
+  ]
+}

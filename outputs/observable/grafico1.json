@@ -1,0 +1,65 @@
+{
+  "id": "aborto-2023-grafico1",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "Justificación y no justificación del aborto en Ecuador",
+      "subtitle": "Datos de la WVS para Ecuador, rondas 2013 y 2018"
+    },
+    "source_note": "Los porcentajes muestran la proporción de personas que justifican y no justifican el aborto, de acuerdo con las preguntas correspondientes de la WVS 2013 y 2018, que puntúan del 1 al 10 el grado de justificación del aborto para los encuestados, en donde 1 es rechazo absoluto y 10 justificación absoluta. Se define la no justificación como respuestas del 1 al 6 y justificación del 7 al 10.",
+    "facet": "anio",
+    "x": "respuesta",
+    "x_order": ["Justifica", "No justifica"],
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "y_domain": [0, 100],
+    "group_width": 0.9,
+    "palette": {
+      "Justifica": "#F8766D",
+      "No justifica": "#00BFC4"
+    },
+    "tip_fields": [
+      {
+        "field": "anio",
+        "label": "Ronda"
+      },
+      {
+        "field": "respuesta",
+        "label": "Respuesta"
+      },
+      {
+        "field": "porcentaje",
+        "label": "Porcentaje",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "anio": "Año 2013",
+      "respuesta": "Justifica",
+      "porcentaje": 5.66,
+      "etiqueta": "6%"
+    },
+    {
+      "anio": "Año 2013",
+      "respuesta": "No justifica",
+      "porcentaje": 94.34,
+      "etiqueta": "94%"
+    },
+    {
+      "anio": "Año 2018",
+      "respuesta": "Justifica",
+      "porcentaje": 11.17,
+      "etiqueta": "11%"
+    },
+    {
+      "anio": "Año 2018",
+      "respuesta": "No justifica",
+      "porcentaje": 88.83,
+      "etiqueta": "89%"
+    }
+  ]
+}

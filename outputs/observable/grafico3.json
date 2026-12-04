@@ -1,0 +1,87 @@
+{
+  "id": "aborto-2023-grafico3",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "No justificación del aborto por nivel educativo",
+      "subtitle": "Datos de la WVS 2018"
+    },
+    "source_note": "Los porcentajes muestran la proporción de personas que no justifican el aborto, de acuerdo con las preguntas correspondientes de la WVS 2018, que puntúan del 1 al 10 el grado de justificación del aborto para los encuestados, en donde 1 es rechazo absoluto y 10 justificación absoluta. Se define la no justificación como respuestas del 1 al 6.",
+    "facet": "panel",
+    "facet_order": ["Encuestados hombres", "Encuestadas mujeres"],
+    "horizontal": true,
+    "drop_empty": true,
+    "x": "nivel_educativo",
+    "x_order": ["Superior", "Medio", "Inferior"],
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "value_axis_label": "% del total",
+    "y_domain": [0, 100],
+    "palette": {
+      "No justifica": "#F8766D"
+    },
+    "color_by": "respuesta",
+    "margin_left": 110,
+    "tip_fields": [
+      {
+        "field": "panel",
+        "label": "Grupo"
+      },
+      {
+        "field": "nivel_educativo",
+        "label": "Nivel educativo"
+      },
+      {
+        "field": "porcentaje",
+        "label": "No justifica el aborto",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "Encuestadas mujeres",
+      "nivel_educativo": "Inferior",
+      "porcentaje": 90.82,
+      "etiqueta": "90,82%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "nivel_educativo": "Medio",
+      "porcentaje": 90.91,
+      "etiqueta": "90,91%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "nivel_educativo": "Superior",
+      "porcentaje": 90.07,
+      "etiqueta": "90,07%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "nivel_educativo": "Inferior",
+      "porcentaje": 89.51,
+      "etiqueta": "89,51%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "nivel_educativo": "Medio",
+      "porcentaje": 85.48,
+      "etiqueta": "85,48%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "nivel_educativo": "Superior",
+      "porcentaje": 86.01,
+      "etiqueta": "86,01%",
+      "respuesta": "No justifica"
+    }
+  ]
+}

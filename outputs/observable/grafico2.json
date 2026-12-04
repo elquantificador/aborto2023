@@ -1,0 +1,51 @@
+{
+  "id": "aborto-2023-grafico2",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "No justificación del aborto por sexo del encuestado",
+      "subtitle": "Encuestra Mundial de Valores 2018"
+    },
+    "source_note": "Los porcentajes muestran la proporción de personas que no justifican el aborto, de acuerdo con las preguntas correspondientes de la WVS 2018, que puntúan del 1 al 10 el grado de justificación del aborto para los encuestados, en donde 1 es rechazo absoluto y 10 justificación absoluta. Se define la no justificación como respuestas del 1 al 6.",
+    "horizontal": true,
+    "x": "sexo",
+    "x_order": ["Mujer", "Hombre"],
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "value_axis_label": "% de la población",
+    "y_domain": [0, 100],
+    "group_width": 0.9,
+    "palette": {
+      "No justifica": "#F8766D"
+    },
+    "color_by": "respuesta",
+    "margin_left": 70,
+    "tip_fields": [
+      {
+        "field": "sexo",
+        "label": "Sexo"
+      },
+      {
+        "field": "porcentaje",
+        "label": "No justifica el aborto",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "sexo": "Hombre",
+      "porcentaje": 86.8,
+      "etiqueta": "86,8%",
+      "respuesta": "No justifica"
+    },
+    {
+      "sexo": "Mujer",
+      "porcentaje": 90.67,
+      "etiqueta": "90,67%",
+      "respuesta": "No justifica"
+    }
+  ]
+}
