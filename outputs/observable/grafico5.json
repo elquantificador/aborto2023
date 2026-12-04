@@ -1,0 +1,122 @@
+{
+  "id": "aborto-2023-grafico5",
+  "kind": "facet-bar",
+  "config": {
+    "heading": {
+      "title": "No justificación del aborto por religión del encuestado",
+      "subtitle": "Datos de la WVS 2018"
+    },
+    "source_note": "Los porcentajes muestran la proporción de personas que no justifican el aborto, de acuerdo con las preguntas correspondientes de la WVS 2018, que puntúan del 1 al 10 el grado de justificación del aborto para los encuestados, en donde 1 es rechazo absoluto y 10 justificación absoluta. Se define la no justificación como respuestas del 1 al 6.",
+    "facet": "panel",
+    "facet_order": ["Encuestados hombres", "Encuestadas mujeres"],
+    "horizontal": true,
+    "drop_empty": true,
+    "x": "religion",
+    "x_order": ["Otro", "Otro Cristiano", "Ortodoxo", "Protestante", "Catolico", "No creyente"],
+    "y": "porcentaje",
+    "label": "etiqueta",
+    "value_format": "percent_points",
+    "value_axis_label": "% del total",
+    "y_domain": [0, 100],
+    "palette": {
+      "No justifica": "#F8766D"
+    },
+    "color_by": "respuesta",
+    "margin_left": 110,
+    "tip_fields": [
+      {
+        "field": "panel",
+        "label": "Grupo"
+      },
+      {
+        "field": "religion",
+        "label": "Religión"
+      },
+      {
+        "field": "porcentaje",
+        "label": "No justifica el aborto",
+        "format": "percent_points"
+      }
+    ]
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "No creyente",
+      "porcentaje": 91.22,
+      "etiqueta": "91,22%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "Catolico",
+      "porcentaje": 89.81,
+      "etiqueta": "89,81%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "Protestante",
+      "porcentaje": 100,
+      "etiqueta": "100%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "Ortodoxo",
+      "porcentaje": 100,
+      "etiqueta": "100%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "Otro Cristiano",
+      "porcentaje": 92,
+      "etiqueta": "92%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestadas mujeres",
+      "religion": "Otro",
+      "porcentaje": 100,
+      "etiqueta": "100%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "religion": "No creyente",
+      "porcentaje": 84.19,
+      "etiqueta": "84,19%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "religion": "Catolico",
+      "porcentaje": 88.85,
+      "etiqueta": "88,85%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "religion": "Protestante",
+      "porcentaje": 100,
+      "etiqueta": "100%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "religion": "Otro Cristiano",
+      "porcentaje": 88.24,
+      "etiqueta": "88,24%",
+      "respuesta": "No justifica"
+    },
+    {
+      "panel": "Encuestados hombres",
+      "religion": "Otro",
+      "porcentaje": 60,
+      "etiqueta": "60%",
+      "respuesta": "No justifica"
+    }
+  ]
+}
